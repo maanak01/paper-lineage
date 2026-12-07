@@ -13,7 +13,7 @@
   --bg:#F1F2EE; --surface:#FBFBF8; --ink:#1D2328; --muted:#5C6569; --line:#C8CDC8; --faint:#E2E5E0;
   --accent:#1E3E9E;
   --l-project:#1D2328; --l-persist:#3E5BBF; --l-measure:#A2457A; --l-immerse:#2C8A86;
-  --l-env:#A9761C; --l-decision:#B5473C; --l-cognition:#5D6C7A; --l-collab:#6B55B0; --l-other:#868B86;
+  --l-env:#A9761C; --l-decision:#B5473C; --l-cognition:#5D6C7A; --l-collab:#6B55B0; --l-hsi:#6E7F1F; --l-social:#A0522D; --l-other:#868B86;
   --f-display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --f-body:"IBM Plex Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
@@ -22,12 +22,12 @@
   --bg:#15191C; --surface:#1C2125; --ink:#E7EAE6; --muted:#9AA3A6; --line:#3A4246; --faint:#262C30;
   --accent:#8FA8FF;
   --l-project:#E7EAE6; --l-persist:#8DA2F2; --l-measure:#E08BB8; --l-immerse:#5CC4BE;
-  --l-env:#E0B05A; --l-decision:#EE8A7F; --l-cognition:#A9B6C2; --l-collab:#B6A6F0; --l-other:#8E948F; color-scheme:dark}}
+  --l-env:#E0B05A; --l-decision:#EE8A7F; --l-cognition:#A9B6C2; --l-collab:#B6A6F0; --l-hsi:#C2D36A; --l-social:#E09A72; --l-other:#8E948F; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#15191C; --surface:#1C2125; --ink:#E7EAE6; --muted:#9AA3A6; --line:#3A4246; --faint:#262C30;
   --accent:#8FA8FF;
   --l-project:#E7EAE6; --l-persist:#8DA2F2; --l-measure:#E08BB8; --l-immerse:#5CC4BE;
-  --l-env:#E0B05A; --l-decision:#EE8A7F; --l-cognition:#A9B6C2; --l-collab:#B6A6F0; --l-other:#8E948F; color-scheme:dark}
+  --l-env:#E0B05A; --l-decision:#EE8A7F; --l-cognition:#A9B6C2; --l-collab:#B6A6F0; --l-hsi:#C2D36A; --l-social:#E09A72; --l-other:#8E948F; color-scheme:dark}
 html,body{background:var(--bg);color:var(--ink)}
 body{font-family:var(--f-body);font-size:14px;line-height:1.7}
 .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;max-width:1500px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
@@ -212,7 +212,9 @@ const LANES=[
  {id:"decision",label:"感情と意思決定"},
  {id:"cognition",label:"認知・情報処理"},
  {id:"collab",label:"共創・コミュニティ"},
- {id:"other",label:"その他（HSI）"}
+ {id:"hsi",label:"離脱・安全機能（HSI）"},
+ {id:"social",label:"周りの反応・共有体験"},
+ {id:"other",label:"その他"}
 ];
 const KIND={read:"読んだ論文",reading:"読解中",root:"古典・理論の根っこ",shared:"未読（2本以上が共通して引用）",bridge:"未読（読んだ論文どうしの橋渡し）",project:"自分の研究"};
 const ETYPE={cites:"引用を確認",concept:"推測（※引用は未確認）",use:"本研究での使い方"};
